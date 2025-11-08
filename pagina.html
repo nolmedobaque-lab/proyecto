@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiwa Cookies</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #faf5ef;
+      color: #333;
+    }
+    header {
+      background: #d9a679;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      color: white;
+      margin: 0;
+      font-size: 28px;
+    }
+    nav a {
+      margin: 0 10px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: url('poster.jpg') center/cover no-repeat;
+      color: white;
+    }
+    .hero h2 {
+      font-size: 40px;
+      margin: 0;
+      text-shadow: 1px 1px 4px #000;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+    }
+    .flex img {
+      width: 250px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    video {
+      width: 100%;
+      border-radius: 15px;
+      margin-top: 15px;
+    }
+    footer {
+      background: #d9a679;
+      padding: 15px;
+      text-align: center;
+      color: white;
+      margin-top: 40px;
+    }
+    .social img {
+      width: 35px;
+      margin: 0 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .social img:hover {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body class="bg-gray-100">
+
+<header style="position:fixed; top:0; left:0; width:100%; z-index:999;">
+  <nav class="w-full bg-amber-400 text-white py-4 px-8 flex justify-between items-center font-semibold">
+    <div style="display:flex; align-items:center; gap:10px;">
+      <img src="fotos/imagen2.png" alt="Logo Kiwa Cookies" style="width:45px; height:45px; border-radius:50%; object-fit:cover;">
+      <span style="font-size:22px; font-weight:bold;">Kiwa Cookies</span>
+    </div>
+
+    <ul class="flex space-x-8" style="display:flex; align-items:center; gap:20px; list-style:none;">
+      <li><button onclick="toggleMenu()" style="background:none;border:none;color:white;font-weight:bold;cursor:pointer;">Menú</button></li>
+      <li><a href="#sobre-nosotros" onclick="showSection('about')">Sobre Nosotros</a></li>
+      <li><a href="#productos" onclick="showSection('productos')">Productos</a></li>
+      <li><a href="#direccion" onclick="showSection('direccion')">Dirección</a></li>
+      <li><a href="#contacto" onclick="showSection('contacto')">Contáctanos</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div style="height:80px;"></div>
+
+  <section id="menu" class="section" style="text-align:center;">
+<img src= "fotos/poster.jpeg" alt="Logo Kiwa Cookies" style="width:500px;margin-bottom:20px;">
+    <img src= "fotos/imagen2.png" alt="Logo Kiwa Cookies" style="width:500px;margin-bottom:20px;">
+    <h2>Bienvenidos a Kiwa Cookies</h2>
+    <p>¡Atrévete a probar lo diferente!
+Galletas sin gluten hechas con plátano y yuca: una combinación única que te da sabor, nutrición y placer en cada crujido. Porque lo saludable también puede ser irresistible. 💪✨.</p>
+    <video controls style="max-width:600px;margin-top:20px;border-radius:15px;">
+      <source src="video/video2.mp4" type="video/mp4">
+    </video>
+    <br><br>
+<h3> Camiseta del emprendimiento</h3>
+    <img src="fotos/camisa.jpeg" alt="Camiseta del emprendimiento" style="width:250px;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+<img src="fotos/yo.jpeg" alt="Camiseta del emprendimiento" style="width:250px;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+
+  </section>
+
+  
+  <div id="inicio" style="position:fixed;top:0;left:0;width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:white;text-shadow:2px 2px 8px black;z-index:1000;overflow:hidden;">
+    <video autoplay muted loop playsinline style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-1;">
+      <source src="video/video1.mp4" type="video/mp4">
+    </video>
+    <h1 style="font-size:60px;margin-bottom:20px;">Kiwa Cookies</h1>
+    <button onclick="entrar()" style="padding:15px 30px;font-size:20px;border:none;border-radius:10px;background:#d9a679;color:white;cursor:pointer;">Ingresar</button>
+  </div>
+  <script>
+    function entrar(){
+      document.getElementById('inicio').style.display = 'none';
+    }
+  </script>
+  
+
+  
+
+  <section id="about" class="section">
+    <h2>Sobre Nosotros</h2>
+    <p>Nacimos con el propósito de ofrecer un snack saludable y lleno de sabor.
+Elaboramos galletas sin gluten hechas con plátano y yuca, ingredientes naturales que reflejan la riqueza de nuestra tierra. Cada receta está pensada para cuidar tu bienestar sin dejar de disfrutar lo dulce de la vida.
+
+Creemos en lo artesanal, en lo simple y en lo auténtico. Por eso, trabajamos con ingredientes reales, apoyando la producción local y promoviendo una alimentación más consciente. 🌿✨
+
+Más que una galleta, queremos brindarte un momento de felicidad natural en cada bocado. 🍌💚.</p>
+    <h3>Misión</h3>
+    <p>Nuestra misión es crear productos que cuiden de ti y del planeta.
+Elaboramos galletas sin gluten con plátano y yuca, apoyando a productores locales y fomentando el consumo sostenible. Cada una de nuestras creaciones refleja el compromiso con una alimentación consciente, saludable y llena de sabor natural.
+Buscamos inspirar a las personas a elegir opciones que nutran su cuerpo, respeten la naturaleza y promuevan un estilo de vida más equilibrado. 🌍💚.</p>
+    <h3>Visión</h3>
+    <p>Nuestra visión es ser un referente en la creación de productos saludables y sostenibles, elaborados con ingredientes naturales que destaquen el valor de nuestra tierra.
+Queremos inspirar a más personas a elegir una alimentación consciente, libre de gluten y llena de sabor, demostrando que lo natural también puede ser delicioso.
+Aspiramos a crecer junto a las comunidades locales, promoviendo el respeto por el medio ambiente y el bienestar de quienes disfrutan cada una de nuestras galletas. 🌱💛.</p>
+<img src= "fotos/familia.jpeg" style="width:400px;margin-bottom:60px;">
+<img src= "fotos/imagen3.jpeg" style="width:400px;margin-bottom:60px;">
+
+  </section>
+
+  <section id="productos" class="section">
+    <h2>Productos</h2>
+    <div class="flex">
+      <div>
+        <h3>Galleta de Plátano</h3>
+        <img src="fotos/verde.png" alt="Galleta de Plátano">
+      </div>
+      <div>
+        <h3>Galleta de Yuca</h3>
+        <img src="fotos/yuca.png" alt="Galleta de Yuca">
+      </div>
+    </div>
+    <h3>Catálogo</h3>
+    <img src="fotos/atras.jpeg" alt="Catálogo" style="width:500px;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+<img src="fotos/adelante.jpeg" alt="Catálogo" style="width:500px;border-radius:20px;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+  </section>
+
+  <section id="direccion" class="section">
+    <h2>Dirección</h2>
+    <p>Encuéntranos aquí:</p>
+    <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.0591279820965!2d-79.9635912!3d-2.1309687999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902d7300289ce0bd%3A0xd76a37655375913!2sSocio%20vivienda%201!5e0!3m2!1ses-419!2sec!4v1762488836233!5m2!1ses-419!2sec" 
+  width="100%" 
+  height="300" 
+  style="border:0; border-radius:15px;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+  </section>
+
+  <footer id="contacto">
+    <h2>Contáctanos</h2>
+    <p>Síguenos en nuestras redes</p>
+    <div class="social">
+      <a href="https://www.facebook.com/share/1AdPDghKgC/" target="_blank"><img src="fotos/3.png" alt="Facebook"></a>
+      <a href="https://www.instagram.com/kiwacookies.rvr?igsh=MXd2amJkbWVhaWNzeg==" target="_blank"><img src="fotos/2.png" alt="Instagram"></a>
+      <a href="https://wa.me/593969678958" target="_blank"><img src="fotos/1.png" alt="WhatsApp"></a>
+    </div>
+    <p>&copy; 2025 Kiwa Cookies</p>
+  </footer>
+<script>
+    const sections = ['menu','about','productos','direccion','contacto'];
+
+    function hideAll(){
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if(el) el.style.display = 'none';
+      });
+    }
+
+    function showSection(id){
+      hideAll();
+      const el = document.getElementById(id);
+      if(el) el.style.display = 'block';
+    }
+
+    hideAll(); // al iniciar no muestra nada
+// Mostrar menú por defecto después de intro
+showSection('menu');
+  </script>
+<script>
+    function toggleMenu() {
+      // Mostrar la sección MENÚ cuando se presiona el botón
+      hideAll();
+      const menu = document.getElementById('menu');
+      if(menu) menu.style.display = 'block';
+    }
+  </script>
+</body>
+</html>
